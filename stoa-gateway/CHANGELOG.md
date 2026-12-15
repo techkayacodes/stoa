@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.62](https://github.com/stoa-platform/stoa/compare/stoa-gateway-v0.9.61...stoa-gateway-v0.9.62) (2026-12-15)
+
+
+### Bug Fixes
+
+* **gateway:** tenants routes (CAB-2662) ([8f70235](https://github.com/stoa-platform/stoa/commit/8f702356f4b186a7920953898720f2c83ee34370))
+
 ## [0.9.61](https://github.com/stoa-platform/stoa/compare/stoa-gateway-v0.9.60...stoa-gateway-v0.9.61) (2026-12-15)
 
 
